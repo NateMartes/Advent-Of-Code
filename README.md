@@ -7,3 +7,4 @@ This is where I document my journey through the annual Christmas-themed programm
 ## Events
 
 * [Advent of Code 2025](https://adventofcode.com/2025) - Language: **Golang** - [View Solutions](./2025)
+* [Advent of Code 2026](https://adventofcode.com/2026) - Language: **Kotlin** - [View Solutions](./2026)
